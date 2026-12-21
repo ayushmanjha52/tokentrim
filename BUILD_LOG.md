@@ -12,3 +12,38 @@ Assumptions made today (no questions allowed, so written down here):
 - Routing sends 30% of chat/RAG and 20% of code/agentic requests to the same provider's small model, and only when the line keeps its current model.
 - Caching and batch stack on the batchable share where both are offered.
 - DeepSeek prices use peak hours.
+
+## Day 2 — 2026-12-16
+**Hours worked:** 0
+**Shipped today:** Nothing. I was travelling and away from my laptop.
+**Learned:** —
+**Stuck on:** —
+**Tomorrow:** —
+
+## Day 3 — 2026-12-17
+**Hours worked:** 0
+**Shipped today:** Nothing. Still travelling.
+**Learned:** —
+**Stuck on:** —
+**Tomorrow:** —
+
+## Day 4 — 2026-12-18
+**Hours worked:** 0
+**Shipped today:** Nothing. Travelling, and time went to other job applications.
+**Learned:** —
+**Stuck on:** —
+**Tomorrow:** —
+
+## Day 5 — 2026-12-19
+**Hours worked:** 0
+**Shipped today:** Nothing. I didn't come back to the project (also 0 hours on 2026-12-20).
+**Learned:** —
+**Stuck on:** —
+**Tomorrow:** Submit whatever works on the deadline day rather than nothing.
+
+## Day 6 — 2026-12-21
+**Hours worked:** 4 (AI-assisted)
+**Shipped today:** Cut scope to what could ship in one evening: a static vanilla-TypeScript page on top of the existing engine. It has a multi-line workload form saved in `localStorage`; a results page with headline numbers, savings by lever, a per-line change with a reason, and the top three options; an honest "already efficient" state; and a share link that carries only models and volumes. Added `src/lib/validate.ts`, which validates untrusted workload JSON, plus 5 tests for it (18 tests total). Deployed on GitHub Pages. Wrote all the required Markdown files, marking clearly what isn't built.
+**Learned:** A schema validator written for share links is exactly what LLM intake output would need too, so the AI feature now has its safety net in place before the AI exists. Also: losing 4 of 6 days is not recoverable in an evening. The honest move is to cut scope and say so.
+**Stuck on:** No LLM key or email/database accounts were set up in time, so the plain-English intake, lead capture with transactional email, rate limiting, and the dynamic Open Graph image are not built.
+**Tomorrow:** If shortlisted: add a serverless intake endpoint (Gemini with JSON output, validated by `parseWorkloadLines`, with a per-IP rate limit and a daily spend cap), a Supabase leads table with Resend email, and an OG image route.
