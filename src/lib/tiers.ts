@@ -22,6 +22,7 @@ const OVERRIDES: Record<string, Partial<Record<TaskType, Tier>>> = {
   // Cheap flagship, but behind the top closed models on agentic/coding benchmarks.
   "mistral-large-4": { code: 2, agentic: 2 },
   "together-qwen4-max": { code: 2, agentic: 2 },
+  "deepseek-v4-pro": { code: 2, agentic: 2 },
   // 3B model: fine for tagging, too weak for long-document summarisation.
   "ministral-3-3b": { summarisation: 3 },
   // Preview model: still frontier quality, flagged as preview in the UI instead.
